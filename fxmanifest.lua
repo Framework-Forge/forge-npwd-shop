@@ -4,7 +4,7 @@ lua54 'yes'
 
 author 'Forge Devs'
 description 'Loja e central de recuperacao do Forge NPWD'
-version '1.0.2'
+version '1.0.3'
 
 dependencies {
     'pr_bridge',
